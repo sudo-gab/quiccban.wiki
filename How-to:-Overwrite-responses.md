@@ -17,6 +17,12 @@ To overwrite responses you need to create a JSON file named ``responses`` in the
 }
 ```
 
+To have no reply set the value to an empty string:
+```json
+{
+	"warn_success": ""
+}
+```
 
 ## Response variables
 Quiccban ships its responses with variables to help you make responses more readable. The following is a list of all responses which offer variables.
