@@ -5,7 +5,7 @@ Quiccban allows you to modify its responses in almost any command it has.
 
 ## List of responses
 
-Responses that can be modified can be located at [ResponseService.cs](https://github.com/strangenesX/quiccban/blob/master/quiccban/quiccban/Services/ResponseService.cs#L22).
+Responses that can be modified can be found at [ResponseService.cs](https://github.com/strangenesX/quiccban/blob/master/quiccban/quiccban/Services/ResponseService.cs#L22).
 
 
 ## Overwriting responses
